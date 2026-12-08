@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Titre de la page</title>
+</head>
+<body><!-- Code pour le menu à insérer juste après <body> -->
+    <ul id="nav">
+      <li><a href="index.html" title="aller à l'accueil">Acceuil</a> </li>
+      <li><a href="page3.html" title="Aller à la page 1">Proposer un projet</a></li>
+      <li><a href="page2.html" title="aller à la page 2">Projets réalisés</a></li>
+    </ul>
+<script>
+  function voter(idProjet) {
+    let elementCompteur = document.getElementById('compteur-' + idProjet);
+    let nombreActuel = parseInt(elementCompteur.innerText);
+    elementCompteur.innerText = nombreActuel + 1;
+  }
+</script>
+
+
+</body>
+      
+</html>
+
+<div class="carte-projet">
+  <h3>Titre du projet </h3>
+  <p class="categorie">Catégorie :  ...</p>
+  <p class="description">Explication détaillée du projet proposée par l'élève...</p>
+  <p class="auteur">Proposé par : Mr X. (Classe)</p>
+  
+  <div class="zone-soutien">
+    <button class="btn-soutien" onclick="voter('projet-1')">👍 Je soutiens le projet</button>
+    <span class="compteur" id="compteur-projet-1">0</span> soutiens
+  </div>
+</div>
+
+
+<script>
+  const btnSoutien = document.querySelector(".btn-soutien");
+  const compteurSoutien = document.querySelector(".compteur");
+
+  let nbSoutiens = 0;
+  let aDejaSoutenu = false;
+
+  if (compteurSoutien) {
+    compteurSoutien.textContent = nbSoutiens;
+  }
+
+  if (btnSoutien) {
+    btnSoutien.addEventListener("click", () => {
+      if (aDejaSoutenu) return;
+
+      nbSoutiens += 1;
+      aDejaSoutenu = true;
+
+      if (compteurSoutien) {
+        compteurSoutien.textContent = nbSoutiens;
+      }
+
+      btnSoutien.textContent = "Projet soutenu";
+      btnSoutien.disabled = true;
+    });
+  }
+</script>
+  
+
+ 

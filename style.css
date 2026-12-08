@@ -1,0 +1,170 @@
+
+
+body {
+  background-image: url(images.jpeg);
+
+}
+p {
+  color: black;
+} 
+
+parableu{
+  color : blue;
+}
+
+paravert{
+  color : green;
+}
+
+
+}
+h1 {
+  font-weight: bold;
+}
+
+img {
+  position: absolute;
+  top: 0;
+  right: 50;
+}
+
+#nav {
+  list-style: none ;
+  margin: 0 ;
+  padding: 0 ;
+  overflow: hidden ;	/* Création du contexte de formatage */
+}
+#nav li {
+  float: left ;
+  width: 150px ;
+  border: 1px solid #600 ;
+  margin-right: 1px ;
+  color: #fff ;
+  background: #c00 ;
+}
+#nav li a {
+  display: block ;
+  background: #c00 ;
+  color: #fff ;
+  font: 1em "Trebuchet MS",Arial,sans-serif ;
+  line-height: 1em ;
+  padding: 4px 0 ;
+  text-align: center ;
+  text-decoration: none ;
+}
+#nav li a:hover, #nav li a:focus, #nav li a:active {
+  background: #900 ;
+  text-decoration: underline ;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  background-color: bisque;
+  color: #fff;
+}
+
+header.page-header {
+  background: no-repeat left/cover url(header.png);
+  display: flex;
+  height: 120px;
+  min-width: 120px;
+  align-items: center;
+  color: #fff;
+  text-shadow: #000 0 0 .2em;
+}
+
+header.page-header > h1 {
+  font: bold calc(1em + 2 * (100vw - 120px) / 100) 'Dancing Script', cursive, fantasy;
+  margin: 2%;
+}
+
+.bouton-projet {
+  display: block;               /* Transforme le bouton en bloc pour pouvoir le centrer */
+  width: 250px;                 /* Définit une largeur fixe pour qu'il soit bien grand */
+  margin: 30px auto;            /* Centre le bouton au milieu de la page */
+  text-align: centre;          /* Centre le texte à l'intérieur */
+  background-color: #3498db;    /* Couleur bleue */
+  color: white;                 /* Texte en blanc */
+  padding: 15px 25px;           /* Donne de l'épaisseur au bouton */
+  text-decoration: none;        /* Enlève le souligné */
+  border-radius: 8px;           /* Arrondit un peu plus les coins */
+  font-size: 18px;              /* Rend le texte un peu plus grand */
+  font-weight: bold;
+}
+
+.carte-projet {
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 20px 20px 0 ;
+  max-width: 300px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.categorie {
+  color: #3498db;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.zone-soutien {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eeeeee;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-soutien {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-soutien:hover {
+  background-color: #27ae60;
+}
+
+.compteur {
+  font-weight: bold;
+  font-size: 18px;
+  color: #333333;
+}
+
+body {
+  background-image: url('fond.jpg'); /* Remplace par le lien ou le nom de ton image */
+  background-size: cover;          /* Étire l'image pour qu'elle couvre tout l'écran sans déformer les proportions */
+  background-repeat: no-repeat;    /* Empêche l'image de se répéter en mosaïque */
+  background-position: center;     /* Centre l'image sur l'écran */
+  background-attachment: fixed;    /* Garde l'image fixe quand on fait défiler la page */
+}
+
+
+body {
+  /* Dégradé du transparent (0) vers le blanc (0.8) */
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95)), 
+                    url(fond.jpg);
+  
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h1 {
+  color: #00000;
+  -webkit-text-stroke: 1px #ffffff
+}
+
+p{
+  color: #00000;
+  -webkit-text-stroke: 1px 
+}
